@@ -1,21 +1,12 @@
 {
-  "latest_version": "2.0",
+  "latest_version": "1.1",
   "minimum_required_version": "1.0",
   "download_url": "https://drive.google.com/file/d/1RRriZ-mM9MPTzJdkDTegrTDIqg8425L3/view?usp=drive_link",
   "force_update": false,
   "changes": [
-    "Improve Overall UI",
-    "Notification Setting Updated",
-    "1",
-    "2",
-    "1",
-    "2",
-    "1",
-    "2",
-    "1",
-    "2",
-    "1",
-    "2"
+    "New Light Mode - Dark Mode Feature Add",
+    "Overpayment Of customer now Saved and Adjust Against Existing/New invoice",
+    "Overall UI Improve"
   ]
 }
 
