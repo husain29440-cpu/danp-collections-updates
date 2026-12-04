@@ -1,13 +1,14 @@
 {
-  "latest_version": "1.0",
+  "latest_version": "1.1",
   "minimum_required_version": "1.0",
-  "download_url": "https://drive.google.com/file/d/1W6roucEaUxS64lhtgX0HIWcYfwSR36WR/view?usp=drive_link",
+  "download_url": "https://drive.google.com/file/d/1EKyV0oL4E6fBSWeIxeT8mgtFI1SEm5_L/view?usp=drive_link",
   "force_update": false,
   "changes": [
     "New Email Feature",
     "Auto Email Reminder Setup",
     "Payment Method With UPI Link Sent with Email",
-    "Send Receipt of Payment via Email"
+    "Send Receipt of Payment via Email",
+    "Bug Fixes"
   ]
 }
 
